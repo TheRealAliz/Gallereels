@@ -1,0 +1,33 @@
+# Gradle
+.gradle/
+build/
+
+# Local machine configuration
+local.properties
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+
+# Kotlin / native build caches
+.kotlin/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Signing material must never be committed
+*.jks
+*.keystore
+keystore.properties
+credentials.txt
+
+# Build outputs
+*.apk
+*.aab
+
+# Local-only reference captures and build checksums
+# (published copies live in docs/)
+/Screenshot_*.jpg
+/gallereels-icon.png
+/SHA256SUMS.txt
